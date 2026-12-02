@@ -1,0 +1,25 @@
+{
+    "name": "freescout/ticketescalator",
+    "description": "",
+    "authors": [
+        {
+            "name": "FreeScout",
+            "email": "support@freescout.net"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\TicketEscalator\\Providers\\TicketEscalatorServiceProvider"
+            ],
+            "aliases": {
+                
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\TicketEscalator\\": ""
+        }
+    }
+}
